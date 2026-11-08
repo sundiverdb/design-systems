@@ -1,0 +1,30 @@
+{
+  "color": {
+    "action": {
+      "$type": "color",
+      "primary": { "$value": "{color.blue.600}", "$description": "Main buttons and links" },
+      "on-primary": { "$value": "{color.neutral.0}" },
+      "secondary": { "$value": "{color.slate.600}" }
+    },
+    "container": {
+      "$type": "color",
+      "primary": { "$value": "{color.blue.100}" },
+      "on-primary": { "$value": "{color.blue.900}" }
+    },
+    "background": { "$type": "color", "$value": "{color.neutral.50}" },
+    "surface": { "$type": "color", "$value": "{color.neutral.0}" },
+    "text": {
+      "$type": "color",
+      "default": { "$value": "{color.neutral.900}" },
+      "muted": { "$value": "{color.neutral.600}" }
+    },
+    "status": {
+      "$type": "color",
+      "good": { "bg": { "$value": "{color.green.100}" }, "fg": { "$value": "{color.green.900}" } },
+      "warn": { "bg": { "$value": "{color.amber.100}" }, "fg": { "$value": "{color.amber.900}" } },
+      "alert": { "bg": { "$value": "{color.red.100}" }, "fg": { "$value": "{color.red.900}" } },
+      "info": { "bg": { "$value": "{color.blue.100}" }, "fg": { "$value": "{color.blue.900}" } },
+      "neutral": { "bg": { "$value": "{color.neutral.100}" }, "fg": { "$value": "{color.neutral.700}" } }
+    }
+  }
+}
