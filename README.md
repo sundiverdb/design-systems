@@ -2,7 +2,9 @@
 
 Design tokens and guidelines for Dave Broschinsky's products: the Usable Health Suite apps, startide.net, usablepatterns.net and becomingux.com. One shared core, one theme per product, every color pair checked against WCAG 2.2 AA on every build.
 
-Last updated: November 8, 2026
+Last updated: November 10, 2026
+
+![Usable Health Suite colors in light and dark mode](docs/images/app-suite-colors.svg)
 
 ## How it fits together
 
@@ -12,6 +14,7 @@ Last updated: November 8, 2026
 | `tokens/themes/<theme>/` | What each product's semantic tokens point to, in light and dark mode, plus the contrast pairs to test | People |
 | `docs/` | Guidelines, written in Markdown and edited in Obsidian | People |
 | `build/` | CSS, JavaScript, TypeScript and JSON, generated on every push | Nobody: the build writes it |
+| `docs/images/` | Specimen pictures of the palette, type, spacing and each theme, generated on every build | Nobody: the build writes it |
 
 Tokens use the [W3C design tokens format](https://www.designtokens.org/) and are built with [Style Dictionary](https://styledictionary.com/).
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="392" viewBox="0 0 460 392" role="img" aria-labelledby="t d">
+<title id="t">Spacing scale</title>
+<desc id="d">space-0 0px, space-1 4px, space-2 8px, space-3 12px, space-4 16px, space-5 20px, space-6 24px, space-8 32px, space-10 40px, space-12 48px, space-16 64px</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111418">Spacing (4-point scale)</text>
+<text x="24" y="60" font-size="13" fill="#4a5260">space-0</text>
+<text x="110" y="60" font-size="13" fill="#4a5260">0px</text>
+<rect x="170" y="48" width="1" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="88" font-size="13" fill="#4a5260">space-1</text>
+<text x="110" y="88" font-size="13" fill="#4a5260">4px</text>
+<rect x="170" y="76" width="16" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="116" font-size="13" fill="#4a5260">space-2</text>
+<text x="110" y="116" font-size="13" fill="#4a5260">8px</text>
+<rect x="170" y="104" width="32" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="144" font-size="13" fill="#4a5260">space-3</text>
+<text x="110" y="144" font-size="13" fill="#4a5260">12px</text>
+<rect x="170" y="132" width="48" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="172" font-size="13" fill="#4a5260">space-4</text>
+<text x="110" y="172" font-size="13" fill="#4a5260">16px</text>
+<rect x="170" y="160" width="64" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="200" font-size="13" fill="#4a5260">space-5</text>
+<text x="110" y="200" font-size="13" fill="#4a5260">20px</text>
+<rect x="170" y="188" width="80" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="228" font-size="13" fill="#4a5260">space-6</text>
+<text x="110" y="228" font-size="13" fill="#4a5260">24px</text>
+<rect x="170" y="216" width="96" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="256" font-size="13" fill="#4a5260">space-8</text>
+<text x="110" y="256" font-size="13" fill="#4a5260">32px</text>
+<rect x="170" y="244" width="128" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="284" font-size="13" fill="#4a5260">space-10</text>
+<text x="110" y="284" font-size="13" fill="#4a5260">40px</text>
+<rect x="170" y="272" width="160" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="312" font-size="13" fill="#4a5260">space-12</text>
+<text x="110" y="312" font-size="13" fill="#4a5260">48px</text>
+<rect x="170" y="300" width="192" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="340" font-size="13" fill="#4a5260">space-16</text>
+<text x="110" y="340" font-size="13" fill="#4a5260">64px</text>
+<rect x="170" y="328" width="256" height="16" rx="3" fill="#2d5da6"/>
+<text x="24" y="376" font-size="13" fill="#4a5260">Bars are drawn at 4x scale.</text>
+</g>
+</svg>

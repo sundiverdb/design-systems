@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="398" viewBox="0 0 820 398" role="img" aria-labelledby="t d">
+<title id="t">Type scale</title>
+<desc id="d">xs 12px, sm 14px, md 16px, lg 18px, xl 20px, 2xl 24px, 3xl 30px, 4xl 36px. Body text never goes below 16px.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111418">Type scale</text>
+<text x="24" y="82.8" font-size="12" fill="#4a5260">xs · 12px</text>
+<text x="140" y="82.8" font-size="12" fill="#1a1e24">Track what helps, and what doesn't.</text>
+<text x="24" y="112.39999999999999" font-size="12" fill="#4a5260">sm · 14px</text>
+<text x="140" y="112.39999999999999" font-size="14" fill="#1a1e24">Track what helps, and what doesn't.</text>
+<text x="24" y="144.79999999999998" font-size="12" fill="#4a5260">md · 16px</text>
+<text x="140" y="144.79999999999998" font-size="16" fill="#1a1e24">Track what helps, and what doesn't.</text>
+<text x="24" y="180" font-size="12" fill="#4a5260">lg · 18px</text>
+<text x="140" y="180" font-size="18" fill="#1a1e24">Track what helps, and what doesn't.</text>
+<text x="24" y="218" font-size="12" fill="#4a5260">xl · 20px</text>
+<text x="140" y="218" font-size="20" fill="#1a1e24" font-weight="700">Track what helps, and what doesn't.</text>
+<text x="24" y="261.6" font-size="12" fill="#4a5260">2xl · 24px</text>
+<text x="140" y="261.6" font-size="24" fill="#1a1e24" font-weight="700">Track what helps, and what doesn't.</text>
+<text x="24" y="313.6" font-size="12" fill="#4a5260">3xl · 30px</text>
+<text x="140" y="313.6" font-size="30" fill="#1a1e24" font-weight="700">Track what helps, and what doesn't.</text>
+<text x="24" y="374" font-size="12" fill="#4a5260">4xl · 36px</text>
+<text x="140" y="374" font-size="36" fill="#1a1e24" font-weight="700">Track what helps, and what doesn't.</text>
+</g>
+</svg>

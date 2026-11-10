@@ -5,9 +5,10 @@
   "description": "Design tokens and guidelines for the Usable Health Suite, startide.net, usablepatterns.net and becomingux.com",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.js",
+    "build": "node scripts/build.js && node scripts/specimens.js",
     "check:contrast": "node scripts/check-contrast.js",
-    "test": "npm run build && npm run check:contrast"
+    "test": "npm run build && npm run check:contrast",
+    "specimens": "node scripts/specimens.js"
   },
   "devDependencies": {
     "style-dictionary": "^5.8.0"

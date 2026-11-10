@@ -8,6 +8,12 @@ Last updated: November 8, 2026
 
 `color.blue.600` (#2D5DA6) is the brand blue, carried over from the migraine app. White text on it is 6.5:1.
 
+## In use
+
+The semantic colors on a sample screen, in light and dark mode, with each status tone's contrast ratio.
+
+![Usable Health Suite colors on a sample Log a migraine card, light and dark mode, with the five status tones and their contrast ratios](../images/app-suite-colors.svg)
+
 ## Semantic colors
 
 | Token | Light | Dark | Use |

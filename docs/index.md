@@ -6,6 +6,7 @@ Last updated: November 8, 2026
 
 ## Pages
 
+- [[foundations|Foundations]]: palette, type scale and spacing, with pictures
 - [[using-tokens|Use the tokens]] on a website, in an app or in Figma
 - [[accessibility|Accessibility rules]] every theme must pass
 - [[adding-a-theme|Add a theme]] for a new product
