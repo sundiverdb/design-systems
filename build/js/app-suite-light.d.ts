@@ -31,6 +31,17 @@ export const colorRed100: string;
 export const colorRed200: string;
 export const colorRed800: string;
 export const colorRed900: string;
+export const colorInk50: string;
+export const colorInk300: string;
+export const colorInk800: string;
+export const colorInk900: string;
+export const colorInk950: string;
+export const colorOrange100: string;
+export const colorOrange500: string;
+export const colorOrange700: string;
+export const colorOrange900: string;
+export const colorSky500: string;
+export const colorSky700: string;
 /** Main buttons and links */
 export const colorActionPrimary: string;
 export const colorActionOnPrimary: string;
@@ -68,18 +79,32 @@ export const radiusLg: number;
 export const radiusPill: number;
 export const targetMin: number;
 export const targetTouch: number;
+export const fontFamilyHeading: [string, string, string];
+export const fontFamilyBody: [string, string, string];
+/** Label (uppercase) */
 export const fontSizeXs: number;
+/** Body/Small */
 export const fontSizeSm: number;
+/** Body/Default, Button */
 export const fontSizeMd: number;
+/** Body/Large */
 export const fontSizeLg: number;
+/** Heading/H3 */
 export const fontSizeXl: number;
+/** Heading/H2 */
 export const fontSize2xl: number;
+/** Heading/H1 */
 export const fontSize3xl: number;
+/** Display */
 export const fontSize4xl: number;
 export const fontWeightRegular: number;
 export const fontWeightMedium: number;
 export const fontWeightBold: number;
+export const fontWeightSemibold: number;
+export const fontWeightExtrabold: number;
 export const fontLineHeightTight: number;
 export const fontLineHeightBody: number;
+export const fontLineHeightDisplay: number;
+export const fontLineHeightHeading: number;
 export const motionDurationFast: string;
 export const motionDurationBase: string;

@@ -3,50 +3,153 @@
     "blue": {
       "$type": "color",
       "$description": "Brand blue family from the Usable Health Suite. 600 is the brand color.",
-      "100": { "$value": "#DCE6F7" },
-      "300": { "$value": "#A9C4F0" },
-      "600": { "$value": "#2D5DA6" },
-      "700": { "$value": "#1E3F73" },
-      "900": { "$value": "#0E2A55" }
+      "100": {
+        "$value": "#DCE6F7"
+      },
+      "300": {
+        "$value": "#A9C4F0"
+      },
+      "600": {
+        "$value": "#2D5DA6"
+      },
+      "700": {
+        "$value": "#1E3F73"
+      },
+      "900": {
+        "$value": "#0E2A55"
+      }
     },
     "slate": {
       "$type": "color",
-      "300": { "$value": "#B4C6E0" },
-      "600": { "$value": "#4A6488" }
+      "300": {
+        "$value": "#B4C6E0"
+      },
+      "600": {
+        "$value": "#4A6488"
+      }
     },
     "neutral": {
       "$type": "color",
-      "0": { "$value": "#FFFFFF" },
-      "50": { "$value": "#F5F7FA" },
-      "100": { "$value": "#ECEFF3" },
-      "200": { "$value": "#D6DAE1" },
-      "300": { "$value": "#C3C8D2" },
-      "600": { "$value": "#4A5260" },
-      "700": { "$value": "#333A45" },
-      "800": { "$value": "#2A2F37" },
-      "900": { "$value": "#1A1E24" },
-      "950": { "$value": "#111418" }
+      "0": {
+        "$value": "#FFFFFF"
+      },
+      "50": {
+        "$value": "#F5F7FA"
+      },
+      "100": {
+        "$value": "#ECEFF3"
+      },
+      "200": {
+        "$value": "#D6DAE1"
+      },
+      "300": {
+        "$value": "#C3C8D2"
+      },
+      "600": {
+        "$value": "#4A5260"
+      },
+      "700": {
+        "$value": "#333A45"
+      },
+      "800": {
+        "$value": "#2A2F37"
+      },
+      "900": {
+        "$value": "#1A1E24"
+      },
+      "950": {
+        "$value": "#111418"
+      }
     },
     "green": {
       "$type": "color",
-      "100": { "$value": "#E3F2E8" },
-      "200": { "$value": "#B6E3C3" },
-      "800": { "$value": "#173A22" },
-      "900": { "$value": "#1B5E20" }
+      "100": {
+        "$value": "#E3F2E8"
+      },
+      "200": {
+        "$value": "#B6E3C3"
+      },
+      "800": {
+        "$value": "#173A22"
+      },
+      "900": {
+        "$value": "#1B5E20"
+      }
     },
     "amber": {
       "$type": "color",
-      "100": { "$value": "#FFF1D6" },
-      "200": { "$value": "#FFD99A" },
-      "800": { "$value": "#4A3200" },
-      "900": { "$value": "#6B3A00" }
+      "100": {
+        "$value": "#FFF1D6"
+      },
+      "200": {
+        "$value": "#FFD99A"
+      },
+      "800": {
+        "$value": "#4A3200"
+      },
+      "900": {
+        "$value": "#6B3A00"
+      }
     },
     "red": {
       "$type": "color",
-      "100": { "$value": "#FDE3E1" },
-      "200": { "$value": "#FFC2BD" },
-      "800": { "$value": "#4D1717" },
-      "900": { "$value": "#8E1B1B" }
+      "100": {
+        "$value": "#FDE3E1"
+      },
+      "200": {
+        "$value": "#FFC2BD"
+      },
+      "800": {
+        "$value": "#4D1717"
+      },
+      "900": {
+        "$value": "#8E1B1B"
+      }
+    },
+    "ink": {
+      "$type": "color",
+      "$description": "Brand-site neutrals from usablepatterns.net. Darker than the app neutrals, so brand accents get more contrast.",
+      "50": {
+        "$value": "#F3F4F6"
+      },
+      "300": {
+        "$value": "#B4BAC4"
+      },
+      "800": {
+        "$value": "#1D232B"
+      },
+      "900": {
+        "$value": "#161A20"
+      },
+      "950": {
+        "$value": "#0B0D10"
+      }
+    },
+    "orange": {
+      "$type": "color",
+      "$description": "Usable Patterns orange. 500 is the brand color; 700 is its text-safe version on white.",
+      "100": {
+        "$value": "#FFE6D9"
+      },
+      "500": {
+        "$value": "#FF5500"
+      },
+      "700": {
+        "$value": "#B83D00"
+      },
+      "900": {
+        "$value": "#5A1E00"
+      }
+    },
+    "sky": {
+      "$type": "color",
+      "$description": "Usable Patterns blue. 500 on dark, 700 on white.",
+      "500": {
+        "$value": "#00AAFF"
+      },
+      "700": {
+        "$value": "#0070A8"
+      }
     }
   }
 }

@@ -1,35 +1,102 @@
 {
   "font": {
+    "family": {
+      "$type": "fontFamily",
+      "heading": {
+        "$value": [
+          "Hanken Grotesk",
+          "system-ui",
+          "sans-serif"
+        ]
+      },
+      "body": {
+        "$value": [
+          "IBM Plex Sans",
+          "system-ui",
+          "sans-serif"
+        ]
+      }
+    },
     "size": {
       "$type": "dimension",
-      "$description": "Type scale. Body text never goes below 16px.",
-      "xs": { "$value": "12px" },
-      "sm": { "$value": "14px" },
-      "md": { "$value": "16px" },
-      "lg": { "$value": "18px" },
-      "xl": { "$value": "20px" },
-      "2xl": { "$value": "24px" },
-      "3xl": { "$value": "30px" },
-      "4xl": { "$value": "36px" }
+      "$description": "Type scale, matched to the Figma text styles. Body text never goes below 16px; xs and sm are for labels and captions only.",
+      "xs": {
+        "$value": "13px",
+        "$description": "Label (uppercase)"
+      },
+      "sm": {
+        "$value": "14px",
+        "$description": "Body/Small"
+      },
+      "md": {
+        "$value": "16px",
+        "$description": "Body/Default, Button"
+      },
+      "lg": {
+        "$value": "20px",
+        "$description": "Body/Large"
+      },
+      "xl": {
+        "$value": "24px",
+        "$description": "Heading/H3"
+      },
+      "2xl": {
+        "$value": "32px",
+        "$description": "Heading/H2"
+      },
+      "3xl": {
+        "$value": "48px",
+        "$description": "Heading/H1"
+      },
+      "4xl": {
+        "$value": "72px",
+        "$description": "Display"
+      }
     },
     "weight": {
       "$type": "fontWeight",
-      "regular": { "$value": 400 },
-      "medium": { "$value": 500 },
-      "bold": { "$value": 700 }
+      "regular": {
+        "$value": 400
+      },
+      "medium": {
+        "$value": 500
+      },
+      "bold": {
+        "$value": 700
+      },
+      "semibold": {
+        "$value": 600
+      },
+      "extrabold": {
+        "$value": 800
+      }
     },
     "line-height": {
       "$type": "number",
-      "tight": { "$value": 1.25 },
-      "body": { "$value": 1.5 }
+      "tight": {
+        "$value": 1.25
+      },
+      "body": {
+        "$value": 1.5
+      },
+      "display": {
+        "$value": 1.05
+      },
+      "heading": {
+        "$value": 1.2
+      }
     }
   },
   "motion": {
     "duration": {
       "$type": "duration",
       "$description": "Set to 0ms when the person has turned on reduced motion.",
-      "fast": { "$value": "150ms" },
-      "base": { "$value": "250ms" }
+      "fast": {
+        "$value": "150ms"
+      },
+      "base": {
+        "$value": "250ms"
+      }
     }
   }
 }

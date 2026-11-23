@@ -1,0 +1,30 @@
+{
+  "color": {
+    "action": {
+      "$type": "color",
+      "primary": { "$value": "{color.orange.500}", "$description": "Main buttons, eyebrows and the logo accent" },
+      "on-primary": { "$value": "{color.ink.950}", "$description": "Dark text on orange. White on orange fails AA." },
+      "secondary": { "$value": "{color.sky.500}", "$description": "Links and secondary buttons" }
+    },
+    "container": {
+      "$type": "color",
+      "primary": { "$value": "{color.ink.800}" },
+      "on-primary": { "$value": "{color.ink.50}" }
+    },
+    "background": { "$type": "color", "$value": "{color.ink.950}" },
+    "surface": { "$type": "color", "$value": "{color.ink.900}" },
+    "text": {
+      "$type": "color",
+      "default": { "$value": "{color.ink.50}" },
+      "muted": { "$value": "{color.ink.300}" }
+    },
+    "status": {
+      "$type": "color",
+      "good": { "bg": { "$value": "{color.green.800}" }, "fg": { "$value": "{color.green.200}" } },
+      "warn": { "bg": { "$value": "{color.amber.800}" }, "fg": { "$value": "{color.amber.200}" } },
+      "alert": { "bg": { "$value": "{color.red.800}" }, "fg": { "$value": "{color.red.200}" } },
+      "info": { "bg": { "$value": "{color.blue.700}" }, "fg": { "$value": "{color.blue.100}" } },
+      "neutral": { "bg": { "$value": "{color.ink.800}" }, "fg": { "$value": "{color.ink.300}" } }
+    }
+  }
+}
