@@ -41,4 +41,4 @@ Every color in the gradient passes 4.5:1 on the page (the lowest is purple at 6.
 
 ## Figma
 
-The "Branding for 3 sites" Figma file uses the shared ink base and a slightly different cyan (#15D4E9) for Becoming UX. The live site uses the violet-tinted night base and #05DDE7. These tokens follow the live site.
+The "Branding for 3 sites" Figma file matches these tokens: the Becoming UX mode uses the night base and cyan #05DDE7 (aligned November 27, 2026).

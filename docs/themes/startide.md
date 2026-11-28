@@ -48,4 +48,4 @@ Like Usable Patterns, the site defaults to dark, but the CSS build defaults to l
 
 ## Figma
 
-The "Branding for 3 sites" Figma file has a "Startide Design" brand mode in cyan (#01AEEF) and blue (#1B7AEE). That is a separate direction from the live site; decide which one wins before the two drift further.
+The "Branding for 3 sites" Figma file matches these tokens. Its Brand collection has a "Startide Dark" mode (orange #FF5500) and a "Startide Light" mode (blue #0069A8 for text and controls, white page). The earlier cyan direction (#01AEEF, #1B7AEE) was retired on November 27, 2026: its blue failed 4.5:1 on cards, and the cyan failed on white (2.5:1). Those two primitives are still in the file, unused.
