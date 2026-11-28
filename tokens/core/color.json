@@ -29,7 +29,6 @@
       }
     },
     "neutral": {
-      "$type": "color",
       "0": {
         "$value": "#FFFFFF"
       },
@@ -39,6 +38,9 @@
       "100": {
         "$value": "#ECEFF3"
       },
+      "150": {
+        "$value": "#E8EAEE"
+      },
       "200": {
         "$value": "#D6DAE1"
       },
@@ -47,6 +49,9 @@
       },
       "600": {
         "$value": "#4A5260"
+      },
+      "650": {
+        "$value": "#4B5563"
       },
       "700": {
         "$value": "#333A45"
@@ -59,7 +64,11 @@
       },
       "950": {
         "$value": "#111418"
-      }
+      },
+      "975": {
+        "$value": "#14171C"
+      },
+      "$type": "color"
     },
     "green": {
       "$type": "color",
@@ -149,6 +158,45 @@
       },
       "700": {
         "$value": "#0070A8"
+      }
+    },
+    "sea": {
+      "$type": "color",
+      "$description": "startide.net blue. 700 is its light-mode color for links, buttons and focus; a darker cousin of sky.500.",
+      "700": {
+        "$value": "#0069A8"
+      }
+    },
+    "neon": {
+      "$type": "color",
+      "$description": "Becoming UX accents from the logo, live on becomingux.com.",
+      "cyan": {
+        "$value": "#05DDE7"
+      },
+      "purple": {
+        "$value": "#A380F7"
+      },
+      "pink": {
+        "$value": "#FF5CC1"
+      }
+    },
+    "night": {
+      "$type": "color",
+      "$description": "Becoming UX darks, a violet-tinted base. 950 is the page; 50 is text.",
+      "50": {
+        "$value": "#F4F2FB"
+      },
+      "300": {
+        "$value": "#B9B5CC"
+      },
+      "800": {
+        "$value": "#201E31"
+      },
+      "900": {
+        "$value": "#171624"
+      },
+      "950": {
+        "$value": "#0D0C14"
       }
     }
   }

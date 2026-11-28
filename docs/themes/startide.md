@@ -1,5 +1,51 @@
 # startide.net
 
-Colors to come. Pick the brand colors, add them to the core palette, then follow [[adding-a-theme|Add a theme]].
+Dave's portfolio. Dark by default, with a light mode the visitor can switch to. The same rules as the other themes: headings in Hanken Grotesk, text in IBM Plex Sans.
 
-Last updated: November 8, 2026
+Last updated: November 27, 2026
+
+![startide.net colors in light and dark mode](../images/startide-colors.svg)
+
+## Colors
+
+| Token | Dark | Light | Use |
+|---|---|---|---|
+| `action.primary` | orange.500 #FF5500 | sea.700 #0069A8 | Links, buttons, eyebrows, focus ring |
+| `action.on-primary` | ink.950 #0B0D10 | neutral.0 #FFFFFF | Text on buttons |
+| `action.secondary` | orange.500 #FF5500 | sea.700 #0069A8 | Secondary buttons and links |
+| `accent.shape` | orange.500 #FF5500 | orange.500 #FF5500 | Card top bars and image borders only |
+| `container.primary` | ink.800 #1D232B | neutral.150 #E8EAEE | Cards, the featured card |
+| `background` | ink.950 #0B0D10 | neutral.0 #FFFFFF | Page |
+| `surface` | ink.900 #161A20 | ink.50 #F3F4F6 | Sections |
+| `text.default` | ink.50 #F3F4F6 | neutral.975 #14171C | Body text |
+| `text.muted` | ink.300 #B4BAC4 | neutral.650 #4B5563 | Captions, labels |
+
+## Why light mode is blue
+
+Bright #FF5500 is only 3.2:1 on white, and any orange dark enough to pass 4.5:1 looks brown. So light mode splits the job: blue #0069A8 for anything people read or click (5.86:1 on white), and bright orange for shapes only, which need 3:1.
+
+- Orange never carries small text in light mode.
+- In dark mode, #FF5500 does everything: 6.07:1 on the page.
+- Dark text on orange buttons. White on #FF5500 is 3.2:1 and fails.
+
+## Contrast
+
+| Pair | Dark | Light |
+|---|---|---|
+| Text on page | 17.68 | 17.96 |
+| Button text on its fill | 6.07 | 5.86 |
+| Accent on section | 5.45 | 5.32 |
+| Muted text on section | 8.95 | 6.87 |
+| Orange shapes on page (3:1 needed) | 6.07 | 3.21 |
+
+## On the site
+
+The live site uses WordPress palette slugs that map to these tokens: `base` = background, `contrast` = text.default, `accent-1` = action.primary, `accent-2` = surface, `accent-3` = container.primary, `accent-4` = text.muted. The full story of how light and dark mode work is in the project notes, "Light and dark mode on startide.net".
+
+## Known gap
+
+Like Usable Patterns, the site defaults to dark, but the CSS build defaults to light. Set `data-theme` on `<html>` (the site's toggle already does).
+
+## Figma
+
+The "Branding for 3 sites" Figma file has a "Startide Design" brand mode in cyan (#01AEEF) and blue (#1B7AEE). That is a separate direction from the live site; decide which one wins before the two drift further.

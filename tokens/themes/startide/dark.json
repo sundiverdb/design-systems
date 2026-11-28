@@ -1,0 +1,94 @@
+{
+  "color": {
+    "action": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.orange.500}",
+        "$description": "Links, buttons, eyebrows and the focus ring in dark mode"
+      },
+      "on-primary": {
+        "$value": "{color.ink.950}"
+      },
+      "secondary": {
+        "$value": "{color.orange.500}",
+        "$description": "Secondary buttons and links in dark mode"
+      }
+    },
+    "container": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.ink.800}"
+      },
+      "on-primary": {
+        "$value": "{color.ink.50}"
+      }
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.ink.950}"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{color.ink.900}"
+    },
+    "text": {
+      "$type": "color",
+      "default": {
+        "$value": "{color.ink.50}"
+      },
+      "muted": {
+        "$value": "{color.ink.300}"
+      }
+    },
+    "status": {
+      "$type": "color",
+      "good": {
+        "bg": {
+          "$value": "{color.green.800}"
+        },
+        "fg": {
+          "$value": "{color.green.200}"
+        }
+      },
+      "warn": {
+        "bg": {
+          "$value": "{color.amber.800}"
+        },
+        "fg": {
+          "$value": "{color.amber.200}"
+        }
+      },
+      "alert": {
+        "bg": {
+          "$value": "{color.red.800}"
+        },
+        "fg": {
+          "$value": "{color.red.200}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$value": "{color.blue.700}"
+        },
+        "fg": {
+          "$value": "{color.blue.100}"
+        }
+      },
+      "neutral": {
+        "bg": {
+          "$value": "{color.ink.800}"
+        },
+        "fg": {
+          "$value": "{color.ink.300}"
+        }
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "shape": {
+        "$value": "{color.orange.500}",
+        "$description": "Card top bars and image borders"
+      }
+    }
+  }
+}

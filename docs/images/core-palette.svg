@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1406" height="556" viewBox="0 0 1406 556" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1790" height="556" viewBox="0 0 1790 556" role="img" aria-labelledby="t d">
 <title id="t">Core palette</title>
-<desc id="d">blue: 100 #dce6f7, 300 #a9c4f0, 600 #2d5da6, 700 #1e3f73, 900 #0e2a55. slate: 300 #b4c6e0, 600 #4a6488. neutral: 0 #ffffff, 50 #f5f7fa, 100 #eceff3, 200 #d6dae1, 300 #c3c8d2, 600 #4a5260, 700 #333a45, 800 #2a2f37, 900 #1a1e24, 950 #111418. green: 100 #e3f2e8, 200 #b6e3c3, 800 #173a22, 900 #1b5e20. amber: 100 #fff1d6, 200 #ffd99a, 800 #4a3200, 900 #6b3a00. red: 100 #fde3e1, 200 #ffc2bd, 800 #4d1717, 900 #8e1b1b</desc>
+<desc id="d">blue: 100 #dce6f7, 300 #a9c4f0, 600 #2d5da6, 700 #1e3f73, 900 #0e2a55. slate: 300 #b4c6e0, 600 #4a6488. neutral: 0 #ffffff, 50 #f5f7fa, 100 #eceff3, 150 #e8eaee, 200 #d6dae1, 300 #c3c8d2, 600 #4a5260, 650 #4b5563, 700 #333a45, 800 #2a2f37, 900 #1a1e24, 950 #111418, 975 #14171c. green: 100 #e3f2e8, 200 #b6e3c3, 800 #173a22, 900 #1b5e20. amber: 100 #fff1d6, 200 #ffd99a, 800 #4a3200, 900 #6b3a00. red: 100 #fde3e1, 200 #ffc2bd, 800 #4d1717, 900 #8e1b1b</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <text x="24" y="28" font-size="18" font-weight="700" fill="#111418">Core palette</text>
@@ -37,27 +37,36 @@
 <rect x="366" y="208" width="120" height="72" rx="8" fill="#eceff3" stroke="#d6dae1"/>
 <text x="376" y="236" font-size="14" font-weight="600" fill="#111418">100</text>
 <text x="376" y="260" font-size="12" fill="#111418">#ECEFF3</text>
-<rect x="494" y="208" width="120" height="72" rx="8" fill="#d6dae1" stroke="#d6dae1"/>
-<text x="504" y="236" font-size="14" font-weight="600" fill="#111418">200</text>
-<text x="504" y="260" font-size="12" fill="#111418">#D6DAE1</text>
-<rect x="622" y="208" width="120" height="72" rx="8" fill="#c3c8d2" stroke="#d6dae1"/>
-<text x="632" y="236" font-size="14" font-weight="600" fill="#111418">300</text>
-<text x="632" y="260" font-size="12" fill="#111418">#C3C8D2</text>
-<rect x="750" y="208" width="120" height="72" rx="8" fill="#4a5260" stroke="#d6dae1"/>
-<text x="760" y="236" font-size="14" font-weight="600" fill="#ffffff">600</text>
-<text x="760" y="260" font-size="12" fill="#ffffff">#4A5260</text>
-<rect x="878" y="208" width="120" height="72" rx="8" fill="#333a45" stroke="#d6dae1"/>
-<text x="888" y="236" font-size="14" font-weight="600" fill="#ffffff">700</text>
-<text x="888" y="260" font-size="12" fill="#ffffff">#333A45</text>
-<rect x="1006" y="208" width="120" height="72" rx="8" fill="#2a2f37" stroke="#d6dae1"/>
-<text x="1016" y="236" font-size="14" font-weight="600" fill="#ffffff">800</text>
-<text x="1016" y="260" font-size="12" fill="#ffffff">#2A2F37</text>
-<rect x="1134" y="208" width="120" height="72" rx="8" fill="#1a1e24" stroke="#d6dae1"/>
-<text x="1144" y="236" font-size="14" font-weight="600" fill="#ffffff">900</text>
-<text x="1144" y="260" font-size="12" fill="#ffffff">#1A1E24</text>
-<rect x="1262" y="208" width="120" height="72" rx="8" fill="#111418" stroke="#d6dae1"/>
-<text x="1272" y="236" font-size="14" font-weight="600" fill="#ffffff">950</text>
-<text x="1272" y="260" font-size="12" fill="#ffffff">#111418</text>
+<rect x="494" y="208" width="120" height="72" rx="8" fill="#e8eaee" stroke="#d6dae1"/>
+<text x="504" y="236" font-size="14" font-weight="600" fill="#111418">150</text>
+<text x="504" y="260" font-size="12" fill="#111418">#E8EAEE</text>
+<rect x="622" y="208" width="120" height="72" rx="8" fill="#d6dae1" stroke="#d6dae1"/>
+<text x="632" y="236" font-size="14" font-weight="600" fill="#111418">200</text>
+<text x="632" y="260" font-size="12" fill="#111418">#D6DAE1</text>
+<rect x="750" y="208" width="120" height="72" rx="8" fill="#c3c8d2" stroke="#d6dae1"/>
+<text x="760" y="236" font-size="14" font-weight="600" fill="#111418">300</text>
+<text x="760" y="260" font-size="12" fill="#111418">#C3C8D2</text>
+<rect x="878" y="208" width="120" height="72" rx="8" fill="#4a5260" stroke="#d6dae1"/>
+<text x="888" y="236" font-size="14" font-weight="600" fill="#ffffff">600</text>
+<text x="888" y="260" font-size="12" fill="#ffffff">#4A5260</text>
+<rect x="1006" y="208" width="120" height="72" rx="8" fill="#4b5563" stroke="#d6dae1"/>
+<text x="1016" y="236" font-size="14" font-weight="600" fill="#ffffff">650</text>
+<text x="1016" y="260" font-size="12" fill="#ffffff">#4B5563</text>
+<rect x="1134" y="208" width="120" height="72" rx="8" fill="#333a45" stroke="#d6dae1"/>
+<text x="1144" y="236" font-size="14" font-weight="600" fill="#ffffff">700</text>
+<text x="1144" y="260" font-size="12" fill="#ffffff">#333A45</text>
+<rect x="1262" y="208" width="120" height="72" rx="8" fill="#2a2f37" stroke="#d6dae1"/>
+<text x="1272" y="236" font-size="14" font-weight="600" fill="#ffffff">800</text>
+<text x="1272" y="260" font-size="12" fill="#ffffff">#2A2F37</text>
+<rect x="1390" y="208" width="120" height="72" rx="8" fill="#1a1e24" stroke="#d6dae1"/>
+<text x="1400" y="236" font-size="14" font-weight="600" fill="#ffffff">900</text>
+<text x="1400" y="260" font-size="12" fill="#ffffff">#1A1E24</text>
+<rect x="1518" y="208" width="120" height="72" rx="8" fill="#111418" stroke="#d6dae1"/>
+<text x="1528" y="236" font-size="14" font-weight="600" fill="#ffffff">950</text>
+<text x="1528" y="260" font-size="12" fill="#ffffff">#111418</text>
+<rect x="1646" y="208" width="120" height="72" rx="8" fill="#14171c" stroke="#d6dae1"/>
+<text x="1656" y="236" font-size="14" font-weight="600" fill="#ffffff">975</text>
+<text x="1656" y="260" font-size="12" fill="#ffffff">#14171C</text>
 <text x="24" y="332" font-size="14" font-weight="600" fill="#333a45">green</text>
 <rect x="110" y="292" width="120" height="72" rx="8" fill="#e3f2e8" stroke="#d6dae1"/>
 <text x="120" y="320" font-size="14" font-weight="600" fill="#111418">100</text>

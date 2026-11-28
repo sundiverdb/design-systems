@@ -1,0 +1,94 @@
+{
+  "color": {
+    "action": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.sea.700}",
+        "$description": "Links, buttons, eyebrows and the focus ring in light mode"
+      },
+      "on-primary": {
+        "$value": "{color.neutral.0}"
+      },
+      "secondary": {
+        "$value": "{color.sea.700}",
+        "$description": "Secondary buttons and links in light mode"
+      }
+    },
+    "container": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.neutral.150}"
+      },
+      "on-primary": {
+        "$value": "{color.neutral.975}"
+      }
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.neutral.0}"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{color.ink.50}"
+    },
+    "text": {
+      "$type": "color",
+      "default": {
+        "$value": "{color.neutral.975}"
+      },
+      "muted": {
+        "$value": "{color.neutral.650}"
+      }
+    },
+    "status": {
+      "$type": "color",
+      "good": {
+        "bg": {
+          "$value": "{color.green.100}"
+        },
+        "fg": {
+          "$value": "{color.green.900}"
+        }
+      },
+      "warn": {
+        "bg": {
+          "$value": "{color.amber.100}"
+        },
+        "fg": {
+          "$value": "{color.amber.900}"
+        }
+      },
+      "alert": {
+        "bg": {
+          "$value": "{color.red.100}"
+        },
+        "fg": {
+          "$value": "{color.red.900}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$value": "{color.blue.100}"
+        },
+        "fg": {
+          "$value": "{color.blue.900}"
+        }
+      },
+      "neutral": {
+        "bg": {
+          "$value": "{color.neutral.100}"
+        },
+        "fg": {
+          "$value": "{color.neutral.700}"
+        }
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "shape": {
+        "$value": "{color.orange.500}",
+        "$description": "Brand orange for card top bars and image borders only. Never small text on light: 3.2:1 on white."
+      }
+    }
+  }
+}

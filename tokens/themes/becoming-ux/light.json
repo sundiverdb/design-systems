@@ -1,0 +1,88 @@
+{
+  "color": {
+    "action": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.neon.cyan}",
+        "$description": "Main buttons, links and the focus ring"
+      },
+      "on-primary": {
+        "$value": "{color.night.950}"
+      },
+      "secondary": {
+        "$value": "{color.neon.purple}",
+        "$description": "Secondary buttons and highlights"
+      }
+    },
+    "container": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.night.800}"
+      },
+      "on-primary": {
+        "$value": "{color.night.50}"
+      }
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.night.950}"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{color.night.900}"
+    },
+    "text": {
+      "$type": "color",
+      "default": {
+        "$value": "{color.night.50}"
+      },
+      "muted": {
+        "$value": "{color.night.300}"
+      }
+    },
+    "status": {
+      "$type": "color",
+      "good": {
+        "bg": {
+          "$value": "{color.green.800}"
+        },
+        "fg": {
+          "$value": "{color.green.200}"
+        }
+      },
+      "warn": {
+        "bg": {
+          "$value": "{color.amber.800}"
+        },
+        "fg": {
+          "$value": "{color.amber.200}"
+        }
+      },
+      "alert": {
+        "bg": {
+          "$value": "{color.red.800}"
+        },
+        "fg": {
+          "$value": "{color.red.200}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$value": "{color.blue.700}"
+        },
+        "fg": {
+          "$value": "{color.blue.100}"
+        }
+      },
+      "neutral": {
+        "bg": {
+          "$value": "{color.ink.800}"
+        },
+        "fg": {
+          "$value": "{color.ink.300}"
+        }
+      }
+    }
+  },
+  "$description": "Becoming UX is dark only, so this file is its one mode. The build treats light.json as the default."
+}

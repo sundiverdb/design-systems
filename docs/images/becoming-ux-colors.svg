@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="520" viewBox="0 0 488 520" role="img" aria-labelledby="t d">
+<title id="t">becoming-ux semantic colors in light and dark mode</title>
+<desc id="d">light mode: background #0d0c14, surface #171624, text #f4f2fb, muted text #b9b5cc, primary button #05dde7 with #0d0c14 text (11.6:1), secondary #a380f7, status tones good, warn, alert, info and neutral each shown with their contrast ratio</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111418">becoming-ux: semantic colors in use</text>
+<rect x="24" y="48" width="440" height="452" rx="12" fill="#0d0c14" stroke="#d6dae1"/>
+<text x="48" y="84" font-size="13" font-weight="600" fill="#b9b5cc">LIGHT MODE</text>
+<rect x="48" y="100" width="392" height="172" rx="10" fill="#171624"/>
+<text x="68" y="136" font-size="20" font-weight="700" fill="#f4f2fb">Log a migraine</text>
+<text x="68" y="162" font-size="14" fill="#b9b5cc">Muted text: how long it lasted, and what helped.</text>
+<rect x="68" y="186" width="148" height="44" rx="8" fill="#05dde7"/>
+<text x="142" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#0d0c14">Save entry</text>
+<rect x="228" y="186" width="148" height="44" rx="8" fill="none" stroke="#a380f7" stroke-width="2"/>
+<text x="302" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#a380f7">Add a note</text>
+<text x="68" y="256" font-size="14" font-weight="600" text-decoration="underline" fill="#05dde7">View history</text>
+<rect x="48" y="292" width="392" height="32" rx="6" fill="#173a22"/>
+<text x="64" y="313" font-size="14" font-weight="600" fill="#b6e3c3">good: Mild</text>
+<text x="424" y="313" font-size="12" text-anchor="end" fill="#b6e3c3">8.9:1</text>
+<rect x="48" y="332" width="392" height="32" rx="6" fill="#4a3200"/>
+<text x="64" y="353" font-size="14" font-weight="600" fill="#ffd99a">warn: Moderate</text>
+<text x="424" y="353" font-size="12" text-anchor="end" fill="#ffd99a">9.0:1</text>
+<rect x="48" y="372" width="392" height="32" rx="6" fill="#4d1717"/>
+<text x="64" y="393" font-size="14" font-weight="600" fill="#ffc2bd">alert: Severe</text>
+<text x="424" y="393" font-size="12" text-anchor="end" fill="#ffc2bd">9.4:1</text>
+<rect x="48" y="412" width="392" height="32" rx="6" fill="#1e3f73"/>
+<text x="64" y="433" font-size="14" font-weight="600" fill="#dce6f7">info: Synced</text>
+<text x="424" y="433" font-size="12" text-anchor="end" fill="#dce6f7">8.3:1</text>
+<rect x="48" y="452" width="392" height="32" rx="6" fill="#1d232b"/>
+<text x="64" y="473" font-size="14" font-weight="600" fill="#b4bac4">neutral: No data</text>
+<text x="424" y="473" font-size="12" text-anchor="end" fill="#b4bac4">8.1:1</text>
+</g>
+</svg>
