@@ -2,7 +2,7 @@
 
 One rule set for every theme: Usable Patterns, startide.net, Becoming UX and the Usable Health Suite. Each layer catches what the one before it can't, so accessibility never depends on someone remembering it.
 
-Last updated: November 27, 2026
+Last updated: December 23, 2026
 
 Target: WCAG 2.2 AA, mapped to EN 301 549 for work in Europe and to Section 508 in the US.
 
@@ -30,7 +30,7 @@ Also built into the tokens:
 - Focus is a 3px ring with a 3px gap, at least 3:1 against the page, and never hidden behind a sticky header (2.4.7, 2.4.11, 2.4.13).
 - Controls are at least 48px tall on the web, with room between them.
 - The accessible name contains the visible label (2.5.3).
-- Borders that define a control use the accent color. The shared border token (`#1D232B`, 1.2:1) is for dividers only.
+- Borders that define a control use the action color. The shared border token (`#1D232B`, 1.2:1) is for dividers only.
 
 See the button rules below for a worked example.
 
@@ -80,9 +80,9 @@ A clean automated result is not proof of accessibility. Automated tools find rou
 |---|---|---|
 | 1 | The accessible name matches the visible label | 2.5.3 |
 | 2 | 48px tall, with a gap between buttons | 2.5.8 |
-| 3 | Dark text on the accent fill, never white on orange | 1.4.3 |
+| 3 | Text on the button is at least 4.5:1. On bright blue that means dark text, never white | 1.4.3 |
 | 4 | A 3px focus ring with a 3px gap, 3:1 or more | 2.4.7, 2.4.13 |
-| 5 | Secondary buttons have a 2px border in the accent color | 1.4.11 |
+| 5 | Secondary buttons have a 2px border in the action color | 1.4.11 |
 
 - **Keyboard:** Tab reaches every button in reading order. Enter and Space activate it.
 - **Button or link:** if it goes somewhere, it is a link; if it does something, it is a button.
@@ -90,6 +90,8 @@ A clean automated result is not proof of accessibility. Automated tools find rou
 
 | Theme | Button text on fill | Secondary on page | Focus ring on page |
 |---|---|---|---|
-| Usable Patterns | 6.1:1 | 7.6:1 | 7.6:1 |
-| startide.net (dark / light) | 6.1:1 / 5.9:1 | 6.1:1 / 5.9:1 | 6.1:1 / 5.9:1 |
+| Usable Patterns | 7.6:1 | 7.6:1 | 7.6:1 |
+| startide.net (dark / light) | 7.6:1 / 5.9:1 | 7.6:1 / 5.9:1 | 7.6:1 / 5.9:1 |
 | Becoming UX | 11.6:1 | 6.5:1 | 11.6:1 |
+
+On startide.net in dark mode, the header links and the theme toggle use an orange focus ring, 6.1:1.

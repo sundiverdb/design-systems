@@ -2,7 +2,7 @@
 
 Start here. Every page in this vault is a Markdown file in the `design-systems` repo on GitHub.
 
-Last updated: November 8, 2026
+Last updated: December 23, 2026
 
 ## Pages
 
@@ -21,7 +21,10 @@ Last updated: November 8, 2026
 
 ## Components
 
-Component pages go in `components/`, one page per component, once the app suite has coded components.
+One page per component, all with the same sections:
+
+- [[components/README|Component list]]: what is ready and what comes next
+- [[components/button|Button]]
 
 ## The one rule
 

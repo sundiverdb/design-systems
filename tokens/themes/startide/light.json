@@ -85,6 +85,10 @@
     },
     "accent": {
       "$type": "color",
+      "emphasis": {
+        "$value": "{color.sea.700}",
+        "$description": "Eyebrow labels in light mode"
+      },
       "shape": {
         "$value": "{color.orange.500}",
         "$description": "Brand orange for card top bars and image borders only. Never small text on light: 3.2:1 on white."
