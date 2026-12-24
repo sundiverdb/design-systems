@@ -54,10 +54,10 @@ export const colorNight300: string;
 export const colorNight800: string;
 export const colorNight900: string;
 export const colorNight950: string;
-/** Links, buttons, eyebrows and the focus ring in dark mode */
+/** Links and main buttons in dark mode */
 export const colorActionPrimary: string;
 export const colorActionOnPrimary: string;
-/** Secondary buttons and links in dark mode */
+/** Secondary buttons in dark mode */
 export const colorActionSecondary: string;
 export const colorContainerPrimary: string;
 export const colorContainerOnPrimary: string;
@@ -75,6 +75,8 @@ export const colorStatusInfoBg: string;
 export const colorStatusInfoFg: string;
 export const colorStatusNeutralBg: string;
 export const colorStatusNeutralFg: string;
+/** Eyebrow labels in dark mode */
+export const colorAccentEmphasis: string;
 /** Card top bars and image borders */
 export const colorAccentShape: string;
 export const space0: number;

@@ -95,9 +95,11 @@
   --font-line-height-heading: 1.2;
   --motion-duration-fast: 0.15s;
   --motion-duration-base: 0.25s;
-  --color-action-primary: var(--color-orange-700); /** Text-safe orange for print, email and light pages */
+  --color-action-primary: var(--color-sky-700); /** Main buttons and links on print, email and light pages */
   --color-action-on-primary: var(--color-neutral-0);
-  --color-action-secondary: var(--color-sky-700); /** Links on light backgrounds */
+  --color-action-secondary: var(--color-sky-700); /** Secondary buttons on light backgrounds */
+  --color-accent-emphasis: var(--color-orange-700); /** Text-safe orange for eyebrow labels */
+  --color-accent-shape: var(--color-orange-500); /** The logo accent and card top bars. Never small text on light: 3.2:1 on white. */
   --color-container-primary: var(--color-orange-100);
   --color-container-on-primary: var(--color-orange-900);
   --color-background: var(--color-neutral-0);
@@ -118,9 +120,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-action-primary: #ff5500; /** Main buttons, eyebrows and the logo accent */
-    --color-action-on-primary: #0b0d10; /** Dark text on orange. White on orange fails AA. */
-    --color-action-secondary: #00aaff; /** Links and secondary buttons */
+    --color-action-primary: #00aaff; /** Main buttons, links and the focus ring on links */
+    --color-action-on-primary: #0b0d10; /** Dark text on blue. White on #00AAFF fails AA. */
+    --color-action-secondary: #00aaff; /** Secondary buttons */
+    --color-accent-emphasis: #ff5500; /** Eyebrow labels */
+    --color-accent-shape: #ff5500; /** The logo accent and card top bars */
     --color-container-primary: #1d232b;
     --color-container-on-primary: #f3f4f6;
     --color-background: #0b0d10;
@@ -145,9 +149,11 @@
  */
 
 :root[data-theme="dark"] {
-  --color-action-primary: #ff5500; /** Main buttons, eyebrows and the logo accent */
-  --color-action-on-primary: #0b0d10; /** Dark text on orange. White on orange fails AA. */
-  --color-action-secondary: #00aaff; /** Links and secondary buttons */
+  --color-action-primary: #00aaff; /** Main buttons, links and the focus ring on links */
+  --color-action-on-primary: #0b0d10; /** Dark text on blue. White on #00AAFF fails AA. */
+  --color-action-secondary: #00aaff; /** Secondary buttons */
+  --color-accent-emphasis: #ff5500; /** Eyebrow labels */
+  --color-accent-shape: #ff5500; /** The logo accent and card top bars */
   --color-container-primary: #1d232b;
   --color-container-on-primary: #f3f4f6;
   --color-background: #0b0d10;

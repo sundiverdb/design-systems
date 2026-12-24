@@ -54,11 +54,15 @@ export const colorNight300: string;
 export const colorNight800: string;
 export const colorNight900: string;
 export const colorNight950: string;
-/** Text-safe orange for print, email and light pages */
+/** Main buttons and links on print, email and light pages */
 export const colorActionPrimary: string;
 export const colorActionOnPrimary: string;
-/** Links on light backgrounds */
+/** Secondary buttons on light backgrounds */
 export const colorActionSecondary: string;
+/** Text-safe orange for eyebrow labels */
+export const colorAccentEmphasis: string;
+/** The logo accent and card top bars. Never small text on light: 3.2:1 on white. */
+export const colorAccentShape: string;
 export const colorContainerPrimary: string;
 export const colorContainerOnPrimary: string;
 export const colorBackground: string;

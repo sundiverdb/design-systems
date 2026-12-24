@@ -70,6 +70,7 @@
   "color-status-info-fg": "#0e2a55",
   "color-status-neutral-bg": "#eceff3",
   "color-status-neutral-fg": "#333a45",
+  "color-accent-emphasis": "#0069a8",
   "color-accent-shape": "#ff5500",
   "space-0": "0px",
   "space-1": "4px",

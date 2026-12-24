@@ -75,6 +75,8 @@ export const colorStatusInfoBg: string;
 export const colorStatusInfoFg: string;
 export const colorStatusNeutralBg: string;
 export const colorStatusNeutralFg: string;
+/** Eyebrow labels in light mode */
+export const colorAccentEmphasis: string;
 /** Brand orange for card top bars and image borders only. Never small text on light: 3.2:1 on white. */
 export const colorAccentShape: string;
 export const space0: number;

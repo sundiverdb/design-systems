@@ -114,14 +114,15 @@
   --color-status-info-fg: var(--color-blue-900);
   --color-status-neutral-bg: var(--color-neutral-100);
   --color-status-neutral-fg: var(--color-neutral-700);
+  --color-accent-emphasis: var(--color-sea-700); /** Eyebrow labels in light mode */
   --color-accent-shape: var(--color-orange-500); /** Brand orange for card top bars and image borders only. Never small text on light: 3.2:1 on white. */
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-action-primary: #ff5500; /** Links, buttons, eyebrows and the focus ring in dark mode */
+    --color-action-primary: #00aaff; /** Links and main buttons in dark mode */
     --color-action-on-primary: #0b0d10;
-    --color-action-secondary: #ff5500; /** Secondary buttons and links in dark mode */
+    --color-action-secondary: #00aaff; /** Secondary buttons in dark mode */
     --color-container-primary: #1d232b;
     --color-container-on-primary: #f3f4f6;
     --color-background: #0b0d10;
@@ -138,6 +139,7 @@
     --color-status-info-fg: #dce6f7;
     --color-status-neutral-bg: #1d232b;
     --color-status-neutral-fg: #b4bac4;
+    --color-accent-emphasis: #ff5500; /** Eyebrow labels in dark mode */
     --color-accent-shape: #ff5500; /** Card top bars and image borders */
   }
 }
@@ -147,9 +149,9 @@
  */
 
 :root[data-theme="dark"] {
-  --color-action-primary: #ff5500; /** Links, buttons, eyebrows and the focus ring in dark mode */
+  --color-action-primary: #00aaff; /** Links and main buttons in dark mode */
   --color-action-on-primary: #0b0d10;
-  --color-action-secondary: #ff5500; /** Secondary buttons and links in dark mode */
+  --color-action-secondary: #00aaff; /** Secondary buttons in dark mode */
   --color-container-primary: #1d232b;
   --color-container-on-primary: #f3f4f6;
   --color-background: #0b0d10;
@@ -166,5 +168,6 @@
   --color-status-info-fg: #dce6f7;
   --color-status-neutral-bg: #1d232b;
   --color-status-neutral-fg: #b4bac4;
+  --color-accent-emphasis: #ff5500; /** Eyebrow labels in dark mode */
   --color-accent-shape: #ff5500; /** Card top bars and image borders */
 }

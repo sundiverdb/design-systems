@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="944" height="520" viewBox="0 0 944 520" role="img" aria-labelledby="t d">
 <title id="t">startide semantic colors in light and dark mode</title>
-<desc id="d">light mode: background #ffffff, surface #f3f4f6, text #14171c, muted text #4b5563, primary button #0069a8 with #ffffff text (5.9:1), secondary #0069a8, status tones good, warn, alert, info and neutral each shown with their contrast ratio. dark mode: background #0b0d10, surface #161a20, text #f3f4f6, muted text #b4bac4, primary button #ff5500 with #0b0d10 text (6.1:1), secondary #ff5500, status tones good, warn, alert, info and neutral each shown with their contrast ratio</desc>
+<desc id="d">light mode: background #ffffff, surface #f3f4f6, text #14171c, muted text #4b5563, primary button #0069a8 with #ffffff text (5.9:1), secondary #0069a8, status tones good, warn, alert, info and neutral each shown with their contrast ratio. dark mode: background #0b0d10, surface #161a20, text #f3f4f6, muted text #b4bac4, primary button #00aaff with #0b0d10 text (7.6:1), secondary #00aaff, status tones good, warn, alert, info and neutral each shown with their contrast ratio</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <text x="24" y="30" font-size="18" font-weight="700" fill="#111418">startide: semantic colors in use</text>
@@ -34,11 +34,11 @@
 <rect x="504" y="100" width="392" height="172" rx="10" fill="#161a20"/>
 <text x="524" y="136" font-size="20" font-weight="700" fill="#f3f4f6">Log a migraine</text>
 <text x="524" y="162" font-size="14" fill="#b4bac4">Muted text: how long it lasted, and what helped.</text>
-<rect x="524" y="186" width="148" height="44" rx="8" fill="#ff5500"/>
+<rect x="524" y="186" width="148" height="44" rx="8" fill="#00aaff"/>
 <text x="598" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#0b0d10">Save entry</text>
-<rect x="684" y="186" width="148" height="44" rx="8" fill="none" stroke="#ff5500" stroke-width="2"/>
-<text x="758" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#ff5500">Add a note</text>
-<text x="524" y="256" font-size="14" font-weight="600" text-decoration="underline" fill="#ff5500">View history</text>
+<rect x="684" y="186" width="148" height="44" rx="8" fill="none" stroke="#00aaff" stroke-width="2"/>
+<text x="758" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#00aaff">Add a note</text>
+<text x="524" y="256" font-size="14" font-weight="600" text-decoration="underline" fill="#00aaff">View history</text>
 <rect x="504" y="292" width="392" height="32" rx="6" fill="#173a22"/>
 <text x="520" y="313" font-size="14" font-weight="600" fill="#b6e3c3">good: Mild</text>
 <text x="880" y="313" font-size="12" text-anchor="end" fill="#b6e3c3">8.9:1</text>

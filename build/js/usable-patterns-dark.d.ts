@@ -54,12 +54,16 @@ export const colorNight300: string;
 export const colorNight800: string;
 export const colorNight900: string;
 export const colorNight950: string;
-/** Main buttons, eyebrows and the logo accent */
+/** Main buttons, links and the focus ring on links */
 export const colorActionPrimary: string;
-/** Dark text on orange. White on orange fails AA. */
+/** Dark text on blue. White on #00AAFF fails AA. */
 export const colorActionOnPrimary: string;
-/** Links and secondary buttons */
+/** Secondary buttons */
 export const colorActionSecondary: string;
+/** Eyebrow labels */
+export const colorAccentEmphasis: string;
+/** The logo accent and card top bars */
+export const colorAccentShape: string;
 export const colorContainerPrimary: string;
 export const colorContainerOnPrimary: string;
 export const colorBackground: string;
