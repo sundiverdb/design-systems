@@ -2,7 +2,7 @@
 
 Design tokens and guidelines for Dave Broschinsky's products: the Usable Health Suite apps, startide.net, usablepatterns.net and becomingux.com. One shared core, one theme per product, every color pair checked against WCAG 2.2 AA on every build.
 
-Last updated: November 22, 2026
+Last updated: December 23, 2026
 
 ![Usable Health Suite colors in light and dark mode](docs/images/app-suite-colors.svg)
 
@@ -58,9 +58,13 @@ A GitHub Action runs the same build on every push to `main`, fails if any color 
 | Theme | Status |
 |---|---|
 | app-suite | Light and dark, taken from the Health Suite's shared theme |
-| startide | Colors to come |
-| usable-patterns | Dark and light, from usablepatterns.net and the Figma brand file |
-| becoming-ux | Colors to come |
+| startide | Dark and light, from startide.net |
+| usable-patterns | Dark, from usablepatterns.net, plus a light mode for print and email |
+| becoming-ux | Dark only, from becomingux.com |
+
+## Components
+
+One page per component in [docs/components](docs/components/README.md), with a list of what is ready and what comes next.
 
 ## License
 

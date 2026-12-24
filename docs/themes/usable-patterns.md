@@ -2,7 +2,7 @@
 
 Accessibility testing, usability and design, in English and French. Dark first, to match usablepatterns.net, with a light mode for print, email and documents.
 
-Last updated: November 22, 2026
+Last updated: December 23, 2026
 
 ![Usable Patterns colors in dark and light mode](../images/usable-patterns-colors.svg)
 
@@ -10,15 +10,21 @@ Last updated: November 22, 2026
 
 | Token | Dark | Light | Use |
 |---|---|---|---|
-| `action.primary` | orange.500 #FF5500 | orange.700 #B83D00 | Main buttons, eyebrows, the logo accent |
-| `action.on-primary` | ink.950 #0B0D10 | neutral.0 #FFFFFF | Text on orange. Never white on #FF5500. |
-| `action.secondary` | sky.500 #00AAFF | sky.700 #0070A8 | Links, secondary buttons |
+| `action.primary` | sky.500 #00AAFF | sky.700 #0070A8 | Main buttons, links |
+| `action.on-primary` | ink.950 #0B0D10 | neutral.0 #FFFFFF | Text on buttons. Never white on #00AAFF. |
+| `action.secondary` | sky.500 #00AAFF | sky.700 #0070A8 | Outlined buttons |
+| `accent.emphasis` | orange.500 #FF5500 | orange.700 #B83D00 | Eyebrow labels |
+| `accent.shape` | orange.500 #FF5500 | orange.500 #FF5500 | The logo accent and card top bars |
 | `background` | ink.950 #0B0D10 | neutral.0 #FFFFFF | Page |
 | `surface` | ink.900 #161A20 | neutral.50 #F5F7FA | Cards and panels |
 | `text.default` | ink.50 #F3F4F6 | ink.950 #0B0D10 | Body text |
 | `text.muted` | ink.300 #B4BAC4 | neutral.600 #4A5260 | Secondary text |
 
 The ink darks come from the live site. They give the brand orange and blue more contrast than the app neutrals do.
+
+## Why buttons are blue
+
+Orange buttons were overwhelming next to the orange logo and labels. Since December 2026 blue means "you can click this" and orange is the brand color. That matches the live site.
 
 ## Type
 
@@ -31,7 +37,7 @@ The logo set, clear space, minimum sizes and don'ts live in the Figma file "Bran
 - Hexagons are always upright (pointy-top).
 - The honeycomb stays orange on every background; only the wordmark flips between white and ink.
 - Number steps and label states so color is never the only cue.
-- Dark text on solid orange.
+- Dark text on solid orange and on solid blue.
 
 ## Known gap
 

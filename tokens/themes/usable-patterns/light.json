@@ -2,9 +2,14 @@
   "color": {
     "action": {
       "$type": "color",
-      "primary": { "$value": "{color.orange.700}", "$description": "Text-safe orange for print, email and light pages" },
+      "primary": { "$value": "{color.sky.700}", "$description": "Main buttons and links on print, email and light pages" },
       "on-primary": { "$value": "{color.neutral.0}" },
-      "secondary": { "$value": "{color.sky.700}", "$description": "Links on light backgrounds" }
+      "secondary": { "$value": "{color.sky.700}", "$description": "Secondary buttons on light backgrounds" }
+    },
+    "accent": {
+      "$type": "color",
+      "emphasis": { "$value": "{color.orange.700}", "$description": "Text-safe orange for eyebrow labels" },
+      "shape": { "$value": "{color.orange.500}", "$description": "The logo accent and card top bars. Never small text on light: 3.2:1 on white." }
     },
     "container": {
       "$type": "color",

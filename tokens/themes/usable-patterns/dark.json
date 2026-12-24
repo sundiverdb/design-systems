@@ -2,9 +2,14 @@
   "color": {
     "action": {
       "$type": "color",
-      "primary": { "$value": "{color.orange.500}", "$description": "Main buttons, eyebrows and the logo accent" },
-      "on-primary": { "$value": "{color.ink.950}", "$description": "Dark text on orange. White on orange fails AA." },
-      "secondary": { "$value": "{color.sky.500}", "$description": "Links and secondary buttons" }
+      "primary": { "$value": "{color.sky.500}", "$description": "Main buttons, links and the focus ring on links" },
+      "on-primary": { "$value": "{color.ink.950}", "$description": "Dark text on blue. White on #00AAFF fails AA." },
+      "secondary": { "$value": "{color.sky.500}", "$description": "Secondary buttons" }
+    },
+    "accent": {
+      "$type": "color",
+      "emphasis": { "$value": "{color.orange.500}", "$description": "Eyebrow labels" },
+      "shape": { "$value": "{color.orange.500}", "$description": "The logo accent and card top bars" }
     },
     "container": {
       "$type": "color",

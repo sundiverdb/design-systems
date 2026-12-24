@@ -3,15 +3,15 @@
     "action": {
       "$type": "color",
       "primary": {
-        "$value": "{color.orange.500}",
-        "$description": "Links, buttons, eyebrows and the focus ring in dark mode"
+        "$value": "{color.sky.500}",
+        "$description": "Links and main buttons in dark mode"
       },
       "on-primary": {
         "$value": "{color.ink.950}"
       },
       "secondary": {
-        "$value": "{color.orange.500}",
-        "$description": "Secondary buttons and links in dark mode"
+        "$value": "{color.sky.500}",
+        "$description": "Secondary buttons in dark mode"
       }
     },
     "container": {
@@ -85,6 +85,10 @@
     },
     "accent": {
       "$type": "color",
+      "emphasis": {
+        "$value": "{color.orange.500}",
+        "$description": "Eyebrow labels in dark mode"
+      },
       "shape": {
         "$value": "{color.orange.500}",
         "$description": "Card top bars and image borders"
